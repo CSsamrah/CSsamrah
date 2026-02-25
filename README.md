@@ -55,16 +55,6 @@
 
 ---
 
-## 📈 Github Profile
-
-<div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CSsamrah&layout=compact&theme=radical)
-
-</div>
-
----
-
 ## 📞 Let's Talk!
 
 **I'm actively looking for new opportunities and love connecting with fellow developers!**
