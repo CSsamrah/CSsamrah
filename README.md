@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👋 Hi, I'm Samrah Fatima
-**Final-Year Software Engineer | AI & Full-Stack Developer**
+**Software Engineer | AI & Full-Stack Developer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Professionally-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/samrah-fatima-)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:samra.fatima.790@gmail.com)
@@ -10,9 +10,9 @@
 
 ##  Quick Facts
 
--  **Final-Year BE Software Engineering** student at Ned University 
 -  **AI & Full-Stack Specialist** with focus on Generative AI applications
 -  **Ignite AI Competition Finalist** - Ranked 3rd in Karachi
+-  **IEEE YESIST12'26 Innovation Competition Finalist (Indonesia)** - Ranked 3rd in Karachi
 -  **Experienced Intern** at Mazik Global & Conceptzi
 -  **Seeking** Full-Stack or AI Software Engineer roles
 
@@ -31,8 +31,8 @@
 ##  Education & Credentials
 
 **Ned University of Engineering and Technology**  
-*BE Software Engineering | CGPA: 3.68/4.0*  
-*2022 - Present*
+*BE Software Engineering | CGPA: 3.7/4.0*  
+*2022 - 2026*
 
 **Certifications & Awards:**
 - 🥉 **Ignite AI Wrapper Competition** - Finalist & Regional 3rd Place
@@ -47,9 +47,9 @@
 
  Backend: `Node.js` `Express.js` `ASP.NET Core` `RESTful APIs` `Azure Functions`
 
- Databases: `PostgreSQL` `MongoDB` `Supabase` `Firebase`
+ Databases: `PostgreSQL` `MongoDB` `Supabase` `Firebase`  `Vector Databases`
 
- AI & Cloud: `Gen-AI` `OpenAI` `Firebase` `Cloudinary` `Azure`
+ AI & Cloud: `Gen-AI` `OpenAI` `Firebase` `Cloudinary` `Azure` `LangChain` `LangGraph`
 
  Tools: `Git` `GitHub` `Postman` `Agile Methodologies`
 
