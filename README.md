@@ -12,7 +12,7 @@
 
 -  **AI & Full-Stack Specialist** with focus on Generative AI applications
 -  **Ignite AI Competition Finalist** - Ranked 3rd in Karachi
--  **IEEE YESIST12'26 Innovation Competition Finalist (Indonesia)** - Ranked 3rd in Karachi
+-  **IEEE YESIST12'26 Innovation Competition Finalist (Indonesia)** 
 -  **Experienced Intern** at Mazik Global & Conceptzi
 -  **Seeking** Full-Stack or AI Software Engineer roles
 
